@@ -7,8 +7,8 @@ plugins:
 # Set `url` to the final docs domain (and add a CNAME file) once it is decided.
 # If the site is published as a project page (https://<user>.github.io/<repo>/),
 # set `baseurl` to "/<repo>". Internal page links are relative, so they work either way.
-url: "https://easyshoppingapps.github.io/Splashify"
-baseurl: "/Splashify"
+url: "https://splashify.easy-shopping.store"
+baseurl: ""
 
 markdown: kramdown
 kramdown:
