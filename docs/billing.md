@@ -19,20 +19,20 @@ Splashify has two plans, **Monthly** and **Yearly**. Both include every feature 
 
 ## The Plans
 
-### Monthly — $29.90 USD per month
+### Monthly — $19 USD per month
 
 | | |
 |---|---|
-| **Price** | $29.90 USD / month |
+| **Price** | $19 USD / month |
 | **Free trial** | 7 days |
 | **Campaigns** | Unlimited |
 | **Slides** | Up to 20 per campaign |
 
-### Yearly — $299 USD per year
+### Yearly — $190 USD per year
 
 | | |
 |---|---|
-| **Price** | $299 USD / year |
+| **Price** | $190 USD / year |
 | **Free trial** | 7 days |
 | **Campaigns** | Unlimited |
 | **Slides** | Up to 20 per campaign |
