@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" font-family="Open Sans, Helvetica, Arial, sans-serif" role="img" aria-label="How Splashify picks a campaign: page match, schedule, device, frequency, then highest priority">
+  <rect width="960" height="300" fill="#ffffff"/>
+  <text x="480" y="34" font-size="16" font-weight="700" text-anchor="middle" fill="#303030">On every page view, each published campaign is checked in this order</text>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a8a8a"/></marker></defs>
+  <g font-size="13" text-anchor="middle">
+    <rect x="20" y="70" width="150" height="90" rx="10" fill="#e6f4f1" stroke="#157878"/>
+    <text x="95" y="102" font-weight="700" fill="#157878">1. Page</text><text x="95" y="124" fill="#303030">Does this page</text><text x="95" y="142" fill="#303030">match its pages?</text>
+    <rect x="205" y="70" width="150" height="90" rx="10" fill="#e6f4f1" stroke="#157878"/>
+    <text x="280" y="102" font-weight="700" fill="#157878">2. Schedule</text><text x="280" y="124" fill="#303030">Is it between its</text><text x="280" y="142" fill="#303030">start and end?</text>
+    <rect x="390" y="70" width="150" height="90" rx="10" fill="#e6f4f1" stroke="#157878"/>
+    <text x="465" y="102" font-weight="700" fill="#157878">3. Device</text><text x="465" y="124" fill="#303030">Desktop, mobile,</text><text x="465" y="142" fill="#303030">or both?</text>
+    <rect x="575" y="70" width="150" height="90" rx="10" fill="#e6f4f1" stroke="#157878"/>
+    <text x="650" y="102" font-weight="700" fill="#157878">4. Frequency</text><text x="650" y="124" fill="#303030">Has this visitor</text><text x="650" y="142" fill="#303030">seen it already?</text>
+    <rect x="760" y="60" width="180" height="110" rx="10" fill="#157878"/>
+    <text x="850" y="94" font-weight="700" fill="#fff">5. Pick one</text><text x="850" y="118" fill="#fff">Highest priority wins.</text><text x="850" y="138" fill="#fff">Tie? Most recently</text><text x="850" y="156" fill="#fff">updated wins.</text>
+  </g>
+  <g stroke="#8a8a8a" stroke-width="2" marker-end="url(#a)">
+    <line x1="172" y1="115" x2="202" y2="115"/><line x1="357" y1="115" x2="387" y2="115"/><line x1="542" y1="115" x2="572" y2="115"/><line x1="727" y1="115" x2="757" y2="115"/>
+  </g>
+  <text x="480" y="220" font-size="14" text-anchor="middle" fill="#303030">A campaign that fails any check is skipped for this page view.</text>
+  <text x="480" y="246" font-size="14" text-anchor="middle" fill="#303030">At most <tspan font-weight="700">one</tspan> campaign is shown per page view, so campaigns never stack on top of each other.</text>
+</svg>

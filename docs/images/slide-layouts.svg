@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" font-family="Open Sans, Helvetica, Arial, sans-serif" role="img" aria-label="Stacked layout versus Split layout">
+  <rect width="960" height="330" fill="#ffffff"/>
+  <text x="240" y="34" font-size="16" font-weight="700" text-anchor="middle" fill="#303030">Stacked</text>
+  <rect x="40" y="52" width="400" height="230" rx="10" fill="#2b3a3a"/>
+  <rect x="140" y="112" width="200" height="16" rx="4" fill="#fff"/>
+  <rect x="170" y="140" width="140" height="10" rx="3" fill="#a8b8b8"/>
+  <rect x="190" y="168" width="100" height="26" rx="13" fill="#fff"/>
+  <rect x="120" y="96" width="240" height="114" fill="none" stroke="#f59f00" stroke-dasharray="5 4"/>
+  <text x="240" y="306" font-size="13" text-anchor="middle" fill="#616161">Elements stacked over a full background image. Choose one of 9 positions.</text>
+  <text x="720" y="34" font-size="16" font-weight="700" text-anchor="middle" fill="#303030">Split</text>
+  <rect x="520" y="52" width="400" height="230" rx="10" fill="#f6f4f0" stroke="#d9d9d9"/>
+  <rect x="520" y="52" width="200" height="230" rx="10" fill="#9fb4b4"/>
+  <text x="620" y="172" font-size="13" text-anchor="middle" fill="#fff">Media image</text>
+  <rect x="748" y="128" width="140" height="16" rx="4" fill="#1a1a1a"/>
+  <rect x="748" y="154" width="110" height="10" rx="3" fill="#8a8a8a"/>
+  <rect x="748" y="180" width="90" height="26" rx="13" fill="#1a1a1a"/>
+  <text x="720" y="306" font-size="13" text-anchor="middle" fill="#616161">Image on one side, content on the other. Stacks on mobile.</text>
+</svg>
