@@ -10,7 +10,7 @@ description: "How Splashify collects, uses, and protects your data"
 
 # Privacy Policy
 
-**Last updated: December 19, 2026**
+**Last updated: December 20, 2026**
 
 This Privacy Policy describes how **Splashify** ("the App", "we", "us") collects, uses, and retains data when you install and use the App on your Shopify store. By installing the App, you agree to the practices described in this policy.
 
@@ -41,7 +41,7 @@ We do **not** collect your personal name, email, or payment information through 
 Data you enter when creating or editing campaigns is stored and associated with your shop:
 
 - **Campaigns**: name, status, priority, design settings, display rules (pages, schedule, trigger, frequency, devices), and timestamps
-- **Slides and elements**: text, links, colors, layout settings, discount codes you choose to display, and the URLs of images you use
+- **Slides and elements**: text, links, colors, layout settings, discount codes you choose to display, countdown end dates, newsletter form wording and customer tags, and the URLs of images you use
 - **Product and collection cards**: the Shopify ID, title, URL, image URL, and price of the product or collection you select
 
 Product details are stored as a **snapshot** taken when you add a product or collection to a slide. This is a copy of publicly available catalogue data from your own store, kept so that campaigns load quickly on your storefront without extra API calls.
@@ -60,28 +60,37 @@ The App records storefront interactions with your campaigns to measure their per
 
 That is the complete record. The App does **not** record IP addresses, user agents, session or device identifiers, referrers, or any customer identity. The App does not use any third-party tracking or advertising service on your storefront.
 
-### 1.4 Data Stored in the Visitor's Browser
+### 1.4 Newsletter Signups
+
+If you add a **Newsletter form** to a campaign, the email address a visitor enters is sent **directly from the visitor's browser to your Shopify store's built-in customer signup**, the same one used by your theme's newsletter form. Shopify creates or updates the customer and records their email marketing consent and the customer tags you set.
+
+The email address is **never sent to, received by, or stored on our servers**, and it is not included in analytics. The customer record is held by Shopify under your store's account, so your own privacy policy and Shopify's terms apply to it. You are responsible for collecting consent in the way the laws that apply to your customers require. The form offers a consent notice or a required consent checkbox for this purpose.
+
+When your store has Shopify's spam protection turned on, signups are checked by **hCaptcha** through Shopify's own integration. That check is provided and controlled by Shopify, not by the App.
+
+### 1.5 Data Stored in the Visitor's Browser
 
 To respect each campaign's **frequency** setting (for example, *Once per day*), the App stores a small amount of data in the visitor's own browser using `localStorage` and `sessionStorage`:
 
-- the ID of each campaign the visitor has seen, and
-- when they last saw it.
+- the ID of each campaign the visitor has seen,
+- when they last saw it, and
+- for campaigns with a newsletter form, a flag noting that the visitor already subscribed through that campaign (so the form isn't shown to them again). The flag does not contain the email address.
 
 This data never leaves the visitor's browser, is not sent to our servers, and contains no personal information. The App sets **no cookies** on your storefront.
 
 ---
 
-### 1.5 Billing Data
+### 1.6 Billing Data
 
 Billing is handled entirely by **Shopify's managed pricing system**. The App asks Shopify which plan your shop is subscribed to and its status (for example, trial end date and next billing date), and caches that answer briefly to reduce API calls. The App never receives, processes, or stores your payment card details or financial information.
 
 ---
 
-### 1.6 Data We Do NOT Collect
+### 1.7 Data We Do NOT Collect
 
 The App does **not** collect or store:
 
-- Customer names, email addresses, or contact information
+- Customer names, email addresses, or contact information (newsletter signups go directly to Shopify, see section 1.4)
 - Customer IP addresses, device identifiers, or browsing history
 - Order, checkout, or cart contents
 - Payment card details or financial information

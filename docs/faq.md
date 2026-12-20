@@ -76,6 +76,21 @@ No. Deleting a campaign is permanent and also deletes its analytics. Deactivate 
 **Does the coupon element create a discount?**
 No. Create the discount in **Shopify admin → Discounts**, then type the same code into the coupon element.
 
+**What time zone does the countdown use?**
+Your store's time zone, the same one used for campaign schedules. Visitors in other time zones see the correct time remaining.
+
+**What happens when a countdown ends?**
+It shows your message, stays at zero, or disappears, depending on **After the countdown ends**. The rest of the campaign keeps showing. To stop the campaign itself, set an **End date** in **Display rules → Schedule**. See [Countdown](campaign-editor#countdown).
+
+**Where do newsletter signups go?**
+Into your Shopify customer list, subscribed to email marketing and tagged `newsletter` plus any tags you add. Find them in **Shopify admin → Customers**. Splashify doesn't store email addresses. See [How signups work](campaign-editor#how-signups-work).
+
+**Can I connect the newsletter form to Klaviyo, Mailchimp, or another email service?**
+The form adds subscribers to Shopify, not directly to another service. Most email marketing apps sync subscribers from your Shopify customer list, so new signups reach them through that sync.
+
+**The newsletter form shows my error message. Why?**
+Usually Shopify's spam protection rejected that signup, for example after many test signups from the same device in a short time, or because a browser extension blocked the spam check. Try again later or from another device. Also check that your theme's own newsletter form works, and that spam protection isn't broken by another app. See the testing tip under [Newsletter Form](campaign-editor#newsletter-form).
+
 **I changed a product's price. Why does the product card still show the old price?**
 Product cards save a copy of the product details when you add them. Open the campaign, select the product element, click **Refresh product data**, and click **Save**. See [Product](campaign-editor#product).
 
@@ -138,7 +153,9 @@ You can help by adding **alt text** to images, using the right heading levels (H
 |---|---|
 | **Campaign** | A full-screen or centered popup made of one or more slides, plus its display rules |
 | **Slide** | One screen within a campaign. Visitors move between slides by scrolling, swiping, or clicking |
-| **Element** | A building block on a slide: heading, text, image, button, spacer, coupon, or product card |
+| **Element** | A building block on a slide: heading, text, image, button, spacer, coupon, product card, countdown, or newsletter form |
+| **Countdown (element)** | A live timer on a slide that counts down to a date you choose |
+| **Newsletter form** | An email signup form on a slide that adds subscribers to your Shopify customer list |
 | **Template** | A ready-made campaign you can start from and customize |
 | **App embed** | The switch in the Theme Editor (**App embeds → Splashify**) that adds Splashify to your storefront |
 | **Display rules** | The settings that decide where, when, how often, and on which devices a campaign appears |

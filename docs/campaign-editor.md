@@ -211,6 +211,108 @@ Clicks on the card are counted as **CTA clicks**.
 
 > **Product details are saved with the campaign.** When you pick a product, Splashify saves a copy of its title, image, and price so the popup loads quickly. If you later change the product in Shopify, click the **Refresh product data** button on the element, then **Save** the campaign.
 
+### Countdown
+
+A live timer that counts down to a date and time you choose, in days, hours, minutes, and seconds. Use it to create urgency for flash sales, launches, and limited-time offers.
+
+**Countdown**
+
+| Setting | What it does |
+|---|---|
+| **Ends on** | The date and time the countdown reaches zero. Times are in your **store's time zone**, shown under the field |
+
+If the date has already passed, a warning appears and the preview shows what visitors see after the countdown ends.
+
+**Display**
+
+| Setting | What it does |
+|---|---|
+| **Format** | **Boxes** (each unit in its own box), **Inline** (numbers separated by a character such as `:`), or **Text** (a compact line such as *2d 4h 10m 5s*) |
+| **Units** | Turn **Days**, **Hours**, **Minutes**, and **Seconds** on or off. Hidden units roll into the next visible one. For example, with days turned off, 2 days and 4 hours shows as **52** hours |
+| **Show labels** | Shows a label under (or after) each number. Edit each label, for example *Days* or *d* |
+| **Two-digit numbers** | Shows **05** instead of **5** |
+| **Separator** | **Inline** format only. The character between numbers (up to 3 characters) |
+
+**Countdown style**
+
+| Setting | What it does |
+|---|---|
+| **Numbers** / **Labels** | Colors of the numbers and the labels |
+| **Box** / **Box corner radius** | **Boxes** format only. The box color (transparency supported) and how rounded its corners are |
+| **Spacing between units** | Space between each unit, in pixels |
+| **Label size** | Label size as a percentage of the number size (20–100%) |
+
+The size of the numbers comes from **Custom font size** in the element's [Style](#style-settings-for-every-element) settings, with separate desktop and mobile sizes. On phones the spacing tightens automatically, and the units wrap onto a second line if they don't fit.
+
+**After the countdown ends**
+
+| Option | What visitors see |
+|---|---|
+| **A message** | The countdown is replaced by your message, such as *This offer has ended.* |
+| **The countdown at zero** | The timer stays on the screen showing zeros |
+| **Nothing (hide the countdown)** | The countdown disappears from the slide |
+
+The switch happens on its own, even if the visitor is watching the popup when the timer reaches zero.
+
+> **Tip:** The countdown element only changes what the timer shows. To stop the whole campaign from appearing after the sale ends, also set an **End date** under [Display rules → Schedule](display-rules). The *Flash sale* template does this for you.
+
+> **Not the same as the countdown notification.** The [countdown notification](display-rules#countdown-notification) is a small corner message that counts down the seconds until a *delayed popup* opens. The Countdown element is part of a slide and counts down to a date you choose.
+
+### Newsletter Form
+
+An email signup form with an email field and a submit button. Signups are added to your store's **Shopify customer list**, subscribed to email marketing, so you can email them with **Shopify Email** or any marketing app that uses your Shopify customers.
+
+**Form**
+
+| Setting | What it does |
+|---|---|
+| **Field label** | Text shown above the email field. Leave it empty to show only the placeholder. Screen readers still read a label either way |
+| **Placeholder** | Hint text inside the empty field, such as *Enter your email* |
+| **Button text** | The submit button text, such as *Subscribe* |
+| **Button text while sending** | Shown while the signup is being sent, such as *Subscribing…* |
+
+**Messages**
+
+| Setting | When it's shown |
+|---|---|
+| **Success** | After a successful signup. It replaces the form |
+| **Error** | When Shopify couldn't save the signup. The visitor can try again |
+| **Invalid email** | When the email address isn't valid. Nothing is sent until it's fixed |
+
+**Consent and privacy**
+
+| Setting | What it does |
+|---|---|
+| **Marketing consent** | **Show a notice under the form** (small print), **Require a checkbox** (the visitor must tick it before subscribing), or **No consent text** |
+| **Notice text** / **Checkbox text** | The consent wording, for example *By subscribing you agree to receive marketing emails. You can unsubscribe at any time.* |
+| **Message when not checked** | **Checkbox** only. Shown if the visitor tries to subscribe without ticking the box |
+| **Customer tags** | Comma-separated tags added to each new subscriber in Shopify, for example `popup, spring-sale`. The tag `newsletter` is always added |
+
+> **Important:** You're responsible for collecting consent in the way the privacy laws that apply to your customers require. For example, many stores selling in the EU use **Require a checkbox**.
+
+**Form style**
+
+| Setting | What it does |
+|---|---|
+| **Layout** | **Side by side** (field and button on one row) or **Stacked**. Side by side stacks automatically on phones |
+| **Size** | **Small**, **Medium**, or **Large** field and button |
+| **Maximum width** | The widest the form can get, in pixels (200–900) |
+| **Field background** / **Field text** / **Border** / **Border width** | Email field colors and border |
+| **Field corner radius** / **Button corner radius** | From square corners to a fully rounded "pill" |
+| **Button background** / **Button text** | Button colors |
+| **Success text** / **Error text** | Colors of the messages |
+
+The text size comes from **Custom font size** in the element's [Style](#style-settings-for-every-element) settings.
+
+#### How signups work
+
+- **Shopify stores the email, not Splashify.** The form sends the email directly to your store's built-in newsletter signup, the same one your theme's footer newsletter form uses. Shopify creates the customer, or updates the existing one, and records their email marketing consent. Splashify never receives or stores the address.
+- **Spam protection.** If your store uses Shopify's spam protection (hCaptcha), the form uses it automatically. Most visitors never see a challenge. If Shopify asks a visitor to prove they're human, they're taken to Shopify's challenge page, and the signup completes after it.
+- **No duplicate signups.** The button is disabled while a signup is being sent. After a visitor subscribes, they see your success message instead of the form if the campaign shows again in the same browser.
+- **Finding subscribers.** In **Shopify admin → Customers**, filter by **Email subscription status** or by your customer tag.
+
+> **Testing tip:** The preview never sends real signups. Submit the form in the preview to see your success message. To test a real signup, publish the campaign and use the form on your storefront. Many signups from the same device in a short time can trigger Shopify's spam protection and show your error message. If that happens, wait a while or test from another device.
+
 ---
 
 ## Style Settings for Every Element
@@ -256,6 +358,8 @@ The center of the editor shows a live preview of the selected slide on a mock st
 - Move between slides inside the preview using the same arrows, dots, and mouse wheel visitors will use.
 - When a [countdown notification](display-rules#countdown-notification) is on, switch between **Popup** and **Countdown** to preview each. Click **Replay** to play it again.
 - **Auto close is disabled in the preview**, so the popup doesn't close while you're editing.
+- **Countdowns tick live** in the preview, so you can see exactly what visitors will see.
+- **Newsletter forms never send real signups** from the preview. Submitting shows your success message for a few seconds, then the form resets. Entering an invalid email shows your *Invalid email* message.
 
 ---
 

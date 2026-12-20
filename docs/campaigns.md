@@ -63,6 +63,10 @@ To run an **Expired** campaign again, open it, change or clear the **End date** 
 
 Templates are fully editable. You can change every slide, color, and setting afterwards.
 
+Templates are grouped by purpose. Each template card shows badges for the special elements it uses, such as **Countdown**, **Newsletter**, or **Coupon**.
+
+#### Showcase and promotions
+
 | Template | What it is |
 |---|---|
 | **Blank campaign** | A single empty hero slide |
@@ -72,7 +76,37 @@ Templates are fully editable. You can change every slide, color, and setting aft
 | **Brand story** | Your brand's story across vertical full-screen chapters (*Our beginning*, *Our values*, *Join us*) |
 | **Feature highlights** | Key product benefits, one per slide. Designed for product pages |
 
+#### Countdowns
+
+| Template | What it is |
+|---|---|
+| **Flash sale** | A 48-hour sale with a boxed countdown, a discount code, and a button. The campaign's end date matches the countdown, so it stops showing when the sale ends |
+| **Product launch countdown** | A split layout with room for a product photo and a countdown to launch day |
+| **Limited-time offer** | A compact centered popup with an inline *hours : minutes : seconds* timer, for offers such as free shipping. Shows on product and collection pages |
+| **Holiday shipping deadline** | Two slides: a countdown to the last day for holiday delivery, then a holiday discount code |
+
+#### Email signup
+
+| Template | What it is |
+|---|---|
+| **Newsletter signup** | A clean, centered signup form. Opens after 8 seconds, once per visitor |
+| **Welcome offer** | A split layout inviting first-time visitors to subscribe for a discount |
+| **VIP early access** | Two vertical slides: the benefits of joining, then a signup form with a required consent checkbox |
+| **Blog subscriber** | A compact signup for readers. Shows only on blog pages (`/blogs/*`) after 15 seconds |
+
+#### Countdown + email signup
+
+| Template | What it is |
+|---|---|
+| **Launch waitlist** | A countdown to a product drop plus a *Notify me* form |
+| **Black Friday VIP** | Three slides: a countdown to the sale, an early-access signup, and a bonus code for existing subscribers |
+| **Seasonal drop alert** | A split layout with a compact text countdown and a *Remind me* form |
+
 > **Tip:** Templates come with sample text and colored backgrounds, plus suggested display rules. For example, *Feature highlights* targets all product pages and *Seasonal sale* shows on every page except the cart. Add your own images and wording, and check the **Display rules** tab before publishing.
+
+> **Countdown templates start in the future.** Their countdowns are set a few days to a few weeks ahead of the moment you create the campaign, so they never start out ended. Set the real date in the Countdown element (and the campaign's end date, if you use one) before publishing.
+
+> **Email signup templates** come with sample customer tags (for example `waitlist` or `vip`) and consent text. Review both before publishing. See [Newsletter Form](campaign-editor#newsletter-form).
 
 ---
 

@@ -43,9 +43,11 @@ You design every campaign in a visual editor with a live preview. No coding is n
 
 ## Key Features
 
-- **Ready-made templates.** Start from *Product launch*, *New collection*, *Seasonal sale*, *Brand story*, *Feature highlights*, or a blank campaign.
+- **Ready-made templates.** More than 15 starting points, grouped into showcase and promotions, countdowns (such as *Flash sale* and *Holiday shipping deadline*), email signup (such as *Newsletter signup* and *Welcome offer*), and campaigns that combine both (such as *Launch waitlist* and *Black Friday VIP*). You can also start from a blank campaign.
 - **Visual campaign editor.** A slide list on the left, a live preview in the center, and settings on the right. Preview in **Desktop** and **Mobile** mode.
-- **Up to 20 slides per campaign.** Each slide can have a heading, rich text, images, buttons, spacers, a **coupon code with a copy button**, and a **product or collection card**.
+- **Up to 20 slides per campaign.** Each slide can have a heading, rich text, images, buttons, spacers, a **coupon code with a copy button**, a **product or collection card**, a **countdown timer**, and a **newsletter signup form**.
+- **Countdown timers.** Count down to any date in your store's time zone, in boxes, inline, or as text. Choose what happens when time runs out: show a message, stay at zero, or hide the timer.
+- **Newsletter signup.** Collect emails straight into your Shopify customer list with email marketing consent, customer tags, an optional consent checkbox, and Shopify's built-in spam protection.
 - **Two slide layouts.** *Stacked* (content over a full background image) and *Split* (image on one side, content on the other).
 - **Full design control.** Fullscreen or centered popup, colors, overlay, close button, entrance and exit animations, arrows, dots, slide counter, and auto close.
 - **Vertical or horizontal navigation.** Visitors move through slides with the mouse wheel, touch swipe, keyboard, arrows, or dots.
