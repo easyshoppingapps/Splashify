@@ -200,16 +200,38 @@ Shows a discount code with a **copy** button, so visitors can copy it in one tap
 
 ### Product
 
-A card that shows one product or collection from your store and links to it.
+Shows one or more products (or collections) from your store as cards that link to them. Show a single featured product, or several at once in a **grid** or a **slider**.
 
-1. Choose **Product** or **Collection**.
-2. Click **Select product** (or **Select collection**) and pick it from your store.
-3. Under **Display**, choose what the card shows: **Image**, **Title**, **Price**, and **Button**.
-4. Set the **Button label** and the **Card background** and **Card text** colors.
+**Products or collections**
 
-Clicks on the card are counted as **CTA clicks**.
+1. Click **Select products** and search for products in your store. Select as many as you want, **up to 12**, and click **Select**.
+   To show collections instead, click **Select collections**. One element shows either products or collections, not both.
+2. Cards appear in the order you picked them. To change the selection later, click **Edit products** (or **Edit collections**). To remove one item, click its delete button.
 
-> **Product details are saved with the campaign.** When you pick a product, Splashify saves a copy of its title, image, and price so the popup loads quickly. If you later change the product in Shopify, click the **Refresh product data** button on the element, then **Save** the campaign.
+**Display layout**
+
+When **2 or more** items are selected, choose how they are shown:
+
+| Setting | What it does |
+|---|---|
+| **Layout** | **Grid** shows the cards in rows and columns. **Slider** shows them in one row that visitors scroll through |
+| **Columns (desktop)** / **Columns (mobile)** | For **Grid**: how many columns (1–4 on desktop, 1–2 on mobile). If the space is too narrow, such as in a split layout, the grid uses fewer columns so cards stay readable |
+| **Cards per view (desktop)** / **(mobile)** | For **Slider**: how many cards are visible at once |
+
+- **Slider:** visitors move through the cards with the **previous / next arrows**, or by **swiping** on phones and trackpads. Arrows hide at the start and end, and when all cards already fit. On phones, the edge of the next card peeks in to show there is more.
+- **Swiping in a slider campaign:** if your campaign also uses horizontal slides, swiping over the product slider scrolls the products first. Once the last product is reached, the next swipe moves to the next slide.
+- **A single item** is always shown as one card, without grid or slider controls.
+
+**Card**
+
+1. Choose what each card shows: **Image**, **Title**, **Price**, and **Button**.
+2. Set the **Button label** and the **Card background** and **Card text** colors. These apply to every card, so all cards look the same. Long titles are shortened to two lines in a grid or slider so cards stay aligned.
+
+Clicks on any card's button are counted as **CTA clicks**.
+
+> **Product details are saved with the campaign.** When you pick products, Splashify saves a copy of each title, image, and price so the popup loads quickly. If you later change a product in Shopify, click **Refresh** on the element, then **Save** the campaign. Products that were deleted from your store are removed from the element when you refresh.
+
+> **Tip:** For a fullscreen campaign, 3–4 columns on desktop and 2 on mobile work well for a grid. Use the slider when you have many products and want to keep the slide short.
 
 ### Countdown
 

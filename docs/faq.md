@@ -92,7 +92,10 @@ The form adds subscribers to Shopify, not directly to another service. Most emai
 Usually Shopify's spam protection rejected that signup, for example after many test signups from the same device in a short time, or because a browser extension blocked the spam check. Try again later or from another device. Also check that your theme's own newsletter form works, and that spam protection isn't broken by another app. See the testing tip under [Newsletter Form](campaign-editor#newsletter-form).
 
 **I changed a product's price. Why does the product card still show the old price?**
-Product cards save a copy of the product details when you add them. Open the campaign, select the product element, click **Refresh product data**, and click **Save**. See [Product](campaign-editor#product).
+Product cards save a copy of the product details when you add them. Open the campaign, select the product element, click **Refresh**, and click **Save**. See [Product](campaign-editor#product).
+
+**Can I show several products in one campaign?**
+Yes. In a **Product** element, click **Select products** and pick up to 12. Then choose **Grid** or **Slider** under **Display layout**. See [Product](campaign-editor#product).
 
 **Can I use custom fonts?**
 Campaign text uses your theme's fonts, so your campaigns automatically match your store's branding.
@@ -153,7 +156,7 @@ You can help by adding **alt text** to images, using the right heading levels (H
 |---|---|
 | **Campaign** | A full-screen or centered popup made of one or more slides, plus its display rules |
 | **Slide** | One screen within a campaign. Visitors move between slides by scrolling, swiping, or clicking |
-| **Element** | A building block on a slide: heading, text, image, button, spacer, coupon, product card, countdown, or newsletter form |
+| **Element** | A building block on a slide: heading, text, image, button, spacer, coupon, product cards (one or several, as a grid or slider), countdown, or newsletter form |
 | **Countdown (element)** | A live timer on a slide that counts down to a date you choose |
 | **Newsletter form** | An email signup form on a slide that adds subscribers to your Shopify customer list |
 | **Template** | A ready-made campaign you can start from and customize |
