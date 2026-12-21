@@ -76,6 +76,18 @@ Templates are grouped by purpose. Each template card shows badges for the specia
 | **Brand story** | Your brand's story across vertical full-screen chapters (*Our beginning*, *Our values*, *Join us*) |
 | **Feature highlights** | Key product benefits, one per slide. Designed for product pages |
 
+#### Long-form splash pages
+
+Ten-slide, fullscreen stories with sample copy and colors written for a specific store category. Use the **Store category** menu to show only the templates for your store. Each type comes in 8 versions: Fashion & apparel, Home & garden, Beauty & personal care, Food & beverage, Health & wellness, Electronics & gadgets, Jewelry & accessories, and Sports, fitness & outdoor.
+
+| Template | What it is |
+|---|---|
+| **New product launch** | Ten vertical slides: *Introducing*, *Our story*, *The reveal*, two feature slides, *Details*, *How to*, *Reviews*, *Launch offer* (discount code) and *Shop* (product grid). Shows once per visitor on the homepage |
+| **New collection** | Ten horizontal slides: *Collection intro*, *The story*, *What makes it*, three category edits, *Featured products*, *Signature piece*, *Early access* (newsletter form) and *Shop the collection*. Shows once a day on the homepage and collection pages |
+| **Lookbook** | Ten photo-led vertical slides: *Cover*, *Editor's note*, five looks, *Details*, *Shop the look* (product grid) and *Shop now*. Shows once per visitor on the homepage after 5 seconds |
+
+> **Add your photos and products.** Long-form templates come with empty image slots (each with suggested alt text) and empty product grids. Until you fill them, the storefront shows the slide color in place of a photo and hides an empty product grid. Replace the sample product names, prices, reviews and discount codes with your own before publishing.
+
 #### Countdowns
 
 | Template | What it is |
