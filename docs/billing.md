@@ -149,6 +149,9 @@ Splashify doesn't ask for payment details. The charge is added to your Shopify b
 **Is there a free plan?**
 No. Splashify offers a 14-day free trial, then a Monthly or Yearly plan.
 
+**Can I use Splashify on a development store?**
+Yes. Splashify is free on Shopify development stores, with every feature and no subscription. If the store later moves to a paid Shopify plan, choose a Splashify plan to keep using the app.
+
 **Do the plans have different features?**
 No. Monthly and Yearly include exactly the same features. Yearly is simply cheaper over a full year.
 
