@@ -10,7 +10,7 @@ description: Monthly and yearly plans, the free trial, and managing your subscri
 
 # Pricing Plans
 
-Splashify has two plans, **Monthly** and **Yearly**. Both include every feature and differ only in how often you are billed. Every new subscription starts with a **7-day free trial**. All billing is handled by Shopify and appears on your regular Shopify invoice.
+Splashify has two plans, **Monthly** and **Yearly**. Both include every feature and differ only in how often you are billed. Every new subscription starts with a **14-day free trial**. All billing is handled by Shopify and appears on your regular Shopify invoice.
 
 * TOC
 {:toc}
@@ -24,7 +24,7 @@ Splashify has two plans, **Monthly** and **Yearly**. Both include every feature 
 | | |
 |---|---|
 | **Price** | $19 USD / month |
-| **Free trial** | 7 days |
+| **Free trial** | 14 days |
 | **Campaigns** | Unlimited |
 | **Slides** | Up to 20 per campaign |
 
@@ -33,7 +33,7 @@ Splashify has two plans, **Monthly** and **Yearly**. Both include every feature 
 | | |
 |---|---|
 | **Price** | $190 USD / year |
-| **Free trial** | 7 days |
+| **Free trial** | 14 days |
 | **Campaigns** | Unlimited |
 | **Slides** | Up to 20 per campaign |
 
@@ -52,7 +52,7 @@ The Yearly plan works out at about **$24.92 per month**, a saving of roughly **1
 
 ---
 
-## The 7-Day Free Trial
+## The 14-Day Free Trial
 
 - The trial starts as soon as you approve a plan.
 - You are **not charged** during the trial.
@@ -113,7 +113,7 @@ Splashify checks your subscription with Shopify regularly. If you've just made a
 
 | Status | What it means |
 |---|---|
-| **Free trial** | Your 7-day trial is running. Everything works. |
+| **Free trial** | Your 14-day trial is running. Everything works. |
 | **Active** | Your paid plan is running. Everything works. |
 | **Awaiting approval** | A plan was selected but not yet approved on Shopify's plan page. |
 | **Declined** | The plan was not approved. Choose a plan again to continue. |
@@ -147,7 +147,7 @@ On your Shopify invoice, under **Settings → Billing** in your Shopify admin.
 Splashify doesn't ask for payment details. The charge is added to your Shopify bill once the trial ends.
 
 **Is there a free plan?**
-No. Splashify offers a 7-day free trial, then a Monthly or Yearly plan.
+No. Splashify offers a 14-day free trial, then a Monthly or Yearly plan.
 
 **Do the plans have different features?**
 No. Monthly and Yearly include exactly the same features. Yearly is simply cheaper over a full year.

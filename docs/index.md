@@ -13,7 +13,7 @@ Welcome to the documentation for **Splashify**. This guide covers everything fro
 | Section | What you'll find |
 |---|---|
 | [Getting Started](getting-started) | Install the app, permissions, and turning Splashify on in your theme |
-| [Pricing Plans](billing) | Monthly and yearly plans, the 7-day free trial, and managing your subscription |
+| [Pricing Plans](billing) | Monthly and yearly plans, the 14-day free trial, and managing your subscription |
 | [Onboarding](onboarding) | The setup guide, a tour of the Dashboard, and your first campaign in 10 minutes |
 | [Campaigns](campaigns) | Create, activate, duplicate, and delete campaigns, and understand their status |
 | [Campaign Editor](campaign-editor) | Build slides, add elements, preview on desktop and mobile, save and publish |

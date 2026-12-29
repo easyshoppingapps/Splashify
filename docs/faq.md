@@ -127,7 +127,7 @@ Screens narrower than 750 pixels count as mobile. Everything else counts as desk
 ## Billing
 
 **Is there a free trial?**
-Yes. Every plan starts with a 7-day free trial, and you aren't charged if you cancel before it ends. See [Pricing Plans](billing).
+Yes. Every plan starts with a 14-day free trial, and you aren't charged if you cancel before it ends. See [Pricing Plans](billing).
 
 **What happens to my campaigns if I stop paying?**
 They stop showing on your storefront but are kept safely. Choose a plan again and they go back live automatically.

@@ -42,7 +42,7 @@ Splashify needs an active plan or free trial before you can use it, so the first
 1. Click **Choose a plan and start free trial**.
 2. Shopify opens its secure plan page. Pick **Monthly** or **Yearly**.
 3. Click **Approve** to confirm.
-4. You are sent back to Splashify with your **7-day free trial** active.
+4. You are sent back to Splashify with your **14-day free trial** active.
 
 You are not charged during the trial, and you can cancel at any time before it ends. Both plans include every feature. See [Pricing Plans](billing) for prices and details.
 
