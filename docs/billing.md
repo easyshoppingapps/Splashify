@@ -37,7 +37,7 @@ Splashify has two plans, **Monthly** and **Yearly**. Both include every feature 
 | **Campaigns** | Unlimited |
 | **Slides** | Up to 20 per campaign |
 
-The Yearly plan works out at about **$24.92 per month**, a saving of roughly **17%** compared to paying monthly.
+The Yearly plan works out at about **$15.83 per month**, a saving of roughly **17%** compared to paying monthly.
 
 ### What every plan includes
 
